@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - AI Workshop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255,255,255,0.10);
+            padding: 50px 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #00e5ff;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #eeeeee;
+        }
+
+        .highlight {
+            color: #00e5ff;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 14px;
+            color: #cccccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="icon">🤖</div>
+
+        <h1>THANK YOU!</h1>
+
+        <h2>AI Workshop</h2>
+
+        <p>
+            Thank you for being a part of our
+            <span class="highlight">Artificial Intelligence Workshop!</span>
+        </p>
+
+        <p>
+            We hope you gained valuable knowledge,
+            learned new AI technologies and enjoyed
+            this wonderful learning experience.
+        </p>
+
+        <p>
+            <br>
+            <span class="highlight">Keep Learning • Keep Innovating • Keep Growing</span>
+        </p>
+
+        <div class="footer">
+            <p>Organized by AI & DS Department</p>
+            <p>Ramachandra College of Engineering</p>
+            <p>© 2026 AI Workshop</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
