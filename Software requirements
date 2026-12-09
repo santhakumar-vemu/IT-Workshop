@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop Software Requirements</title>
+</head>
+
+<body bgcolor="lightblue">
+
+    <h1 align="center">IT WORKSHOP</h1>
+
+    <h2 align="center">Software Requirements</h2>
+
+    <hr>
+
+    <h3>Introduction:</h3>
+
+    <p>
+        IT Workshop is used to learn basic computer skills,
+        internet usage, HTML programming and software tools.
+        It helps students understand the fundamentals of
+        information technology.
+    </p>
+
+    <h3>Software Requirements:</h3>
+
+    <table border="1" cellpadding="10" cellspacing="0"
+           align="center" width="80%">
+
+        <tr bgcolor="lightgreen">
+            <th>S.No</th>
+            <th>Software Name</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Operating System</td>
+            <td>Windows 10 / Windows 11</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Web Browser</td>
+            <td>Google Chrome / Mozilla Firefox</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Code Editor</td>
+            <td>Visual Studio Code / Notepad</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Programming Language</td>
+            <td>HTML5</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Office Software</td>
+            <td>MS Office / LibreOffice</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>PDF Reader</td>
+            <td>Adobe Acrobat Reader</td>
+        </tr>
+
+    </table>
+
+    <h3>Uses of IT Workshop:</h3>
+
+    <ul>
+        <li>Learning basic computer operations</li>
+        <li>Creating web pages using HTML</li>
+        <li>Using internet and web browsers</li>
+        <li>Working with office applications</li>
+        <li>Understanding software tools</li>
+    </ul>
+
+    <h3>Conclusion:</h3>
+
+    <p>
+        IT Workshop helps students develop basic computer
+        knowledge and practical skills in information technology.
+    </p>
+
+    <hr>
+
+    <p align="center">
+        <b>Designed by B.Tech 1st Year Student</b>
+    </p>
+
+</body>
+</html>
