@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advantages of IT Workshop</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #dbeafe, #e0f2fe);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        h2 {
+            color: #003366;
+        }
+
+        ul {
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        .box {
+            background-color: #e6f3ff;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 5px solid #0066cc;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ADVANTAGES OF IT WORKSHOP</h1>
+    <p>Information Technology for a Better Future</p>
+</header>
+
+<div class="container">
+
+    <h2>Introduction</h2>
+
+    <p>
+        An IT workshop is a training program where students
+        learn about computers, software, technology and
+        practical applications of Information Technology.
+    </p>
+
+    <h2>Advantages of IT Workshop</h2>
+
+    <div class="box">
+        <h3>1. Improves Technical Skills</h3>
+        <p>Helps students develop computer and programming skills.</p>
+    </div>
+
+    <div class="box">
+        <h3>2. Practical Knowledge</h3>
+        <p>Provides hands-on experience with modern technology.</p>
+    </div>
+
+    <div class="box">
+        <h3>3. Career Opportunities</h3>
+        <p>Helps students prepare for future IT careers.</p>
+    </div>
+
+    <div class="box">
+        <h3>4. Teamwork</h3>
+        <p>Encourages students to work together and share ideas.</p>
+    </div>
+
+    <div class="box">
+        <h3>5. Problem Solving</h3>
+        <p>Improves logical thinking and problem-solving abilities.</p>
+    </div>
+
+    <div class="box">
+        <h3>6. Knowledge of New Technology</h3>
+        <p>Introduces students to AI, cloud computing and cybersecurity.</p>
+    </div>
+
+    <h2>Conclusion</h2>
+
+    <p>
+        IT workshops are very useful for students because
+        they improve technical knowledge, practical skills
+        and confidence. They help students build a bright future.
+    </p>
+
+</div>
+
+<footer>
+    <p>Created by: Student | IT Workshop</p>
+</footer>
+
+</body>
+</html>
