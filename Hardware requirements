@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Workshop - Hardware Requirements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fa;
+            color: #333;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #2563eb;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 85%;
+            margin: 25px auto;
+        }
+
+        .section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        h2 {
+            color: #1d4ed8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        ul {
+            line-height: 2;
+        }
+
+        .register {
+            text-align: center;
+            background: #172554;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #facc15;
+            color: #172554;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>IT WORKSHOP 2026</h1>
+    <p>Hardware Requirements & Technical Setup</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#software">Software</a>
+    <a href="#register">Registration</a>
+</nav>
+
+<div class="container">
+
+    <section class="section" id="about">
+        <h2>About the Workshop</h2>
+        <p>
+            Welcome to our IT Workshop! This workshop helps students
+            develop technical skills and gain practical knowledge
+            about computers, hardware and software technologies.
+        </p>
+    </section>
+
+    <section class="section" id="hardware">
+        <h2>Hardware Requirements</h2>
+
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Minimum Requirements</th>
+                <th>Recommended</th>
+            </tr>
+
+            <tr>
+                <td>Processor</td>
+                <td>Intel Core i3</td>
+                <td>Intel Core i5 or equivalent</td>
+            </tr>
+
+            <tr>
+                <td>RAM</td>
+                <td>4 GB</td>
+                <td>8 GB or above</td>
+            </tr>
+
+            <tr>
+                <td>Storage</td>
+                <td>128 GB HDD/SSD</td>
+                <td>256 GB SSD or above</td>
+            </tr>
+
+            <tr>
+                <td>Monitor</td>
+                <td>HD Display</td>
+                <td>Full HD Display</td>
+            </tr>
+
+            <tr>
+                <td>Keyboard & Mouse</td>
+                <td>Basic Keyboard and Mouse</td>
+                <td>USB Keyboard and Mouse</td>
+            </tr>
+
+            <tr>
+                <td>Internet</td>
+                <td>Basic Internet Connection</td>
+                <td>High-Speed Wi-Fi</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="section" id="software">
+        <h2>Software Requirements</h2>
+        <ul>
+            <li>Windows 10 / Windows 11 / Linux</li>
+            <li>Google Chrome or Microsoft Edge</li>
+            <li>Visual Studio Code</li>
+            <li>Python and C Compiler</li>
+            <li>Microsoft Office</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Additional Requirements</h2>
+        <ul>
+            <li>Laptop or Desktop Computer</li>
+            <li>Power Adapter and Charging Cable</li>
+            <li>Notebook and Pen</li>
+            <li>USB Flash Drive (Optional)</li>
+        </ul>
+    </section>
+
+    <section class="register" id="register">
+        <h2>Join Our IT Workshop!</h2>
+        <p>Enhance your technical knowledge and practical skills.</p>
+        <button onclick="alert('Thank you for your interest!')">
+            Register Now
+        </button>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 IT Workshop | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
